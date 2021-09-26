@@ -1,1 +1,1 @@
-![Test](ConnFins.png)
+![Diagrama](https://github.com/nascimentotech/ConnFins/blob/af6b941b4550458795d382bf12d8480c8b53fc50/ConnFins.png)
