@@ -1,3 +1,5 @@
+# Como funciona?
+
 Em nossa plataforma você encontra os melhores analistas de investimentos das mais diversas áreas.
 
 Aqui você tem a opção de definir preferências e requisitos para a escolha de empresas disponíveis no mercados de ações. Dessa forma, poderá encontrar as empresas que mais se encaixam com seus ideais. Nosso algoritmo irá apresentá-lo os analistas e as empresas que melhor se encaixam com suas preferências.
