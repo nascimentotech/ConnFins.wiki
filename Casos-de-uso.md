@@ -1,4 +1,4 @@
-# Definir Requisitos
+# Definição de preferências e requisitos
 
 > Ator: Cliente
 
